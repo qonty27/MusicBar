@@ -1,0 +1,59 @@
+#ifndef MUSICBAR_RESOURCE_IDS_H
+#define MUSICBAR_RESOURCE_IDS_H
+#define IDI_MB_APP 1
+#define IDD_MB_ACCOUNT 101
+#define IDC_MB_TOKEN 102
+#define IDC_MB_BROWSER 106
+#define IDD_MB_DAYS 107
+#define IDC_MB_DAYS 108
+#define IDC_MB_KEY0 140
+#define IDC_MB_KEY1 141
+#define IDC_MB_KEY2 142
+#define IDC_MB_KEY3 143
+#define IDC_MB_KEY4 144
+#define IDC_MB_KEY5 145
+#define IDC_MB_KEY6 146
+#define IDC_MB_KEY7 147
+#define IDC_MB_KEY8 148
+#define IDD_MB_PROMPT 180
+#define IDD_MB_SYNC 181
+#define IDC_MB_CLOSE 190
+#define IDC_MB_MINUS 191
+#define IDC_MB_PLUS 192
+#define IDC_MB_TITLE 201
+#define IDC_MB_HELP 202
+#define IDC_MB_LABEL 203
+#define IDC_MB_WARNING 204
+#define IDC_MB_MESSAGE 218
+#define IDC_MB_SCROLL 219
+#define IDD_MB_CENTER 300
+#define IDC_MB_PAGE0 310
+#define IDC_MB_PAGE1 311
+#define IDC_MB_PAGE2 312
+#define IDC_MB_PAGE3 313
+#define IDC_MB_PAGE4 314
+#define IDC_MB_PAGE5 315
+#define IDC_MB_PAGE6 316
+#define IDC_MB_ROW0 330
+#define IDC_MB_ROW1 331
+#define IDC_MB_ROW2 332
+#define IDC_MB_ROW3 333
+#define IDC_MB_ROW4 334
+#define IDC_MB_ROW5 335
+#define IDC_MB_ROW6 336
+#define IDC_MB_ROW7 337
+#define IDC_MB_ROW8 338
+#define IDC_MB_ROW9 339
+#define IDC_MB_ROW10 340
+#define IDC_MB_ROW11 341
+#define IDM_MB_TIMER 5000
+#define IDM_MB_PLAYLIST 10000
+#define WM_MB_MEDIA (WM_APP + 1)
+#define WM_MB_VOLUME (WM_APP + 2)
+#define WM_MB_REPLACE (WM_APP + 3)
+#define WM_MB_TRAY (WM_APP + 10)
+#define WM_MB_MENU (WM_APP + 11)
+#define WM_MB_DONE (WM_APP + 12)
+#define WM_MB_CENTER (WM_APP + 14)
+#define WM_MB_STARTUP (WM_APP + 62)
+#endif

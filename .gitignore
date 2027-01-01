@@ -1,0 +1,10 @@
+/build/
+/dist/
+/.vs/
+/build-local/
+/MusicBar.portable
+/MusicBar.installed
+/MusicBar.defaults.ini
+*.user
+*.pdb
+/MusicBar.portable.ini
